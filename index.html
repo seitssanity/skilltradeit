@@ -1,0 +1,20 @@
+<!doctype html>
+<!-- Главная страница: HTML задает структуру, а styles.css отвечает за внешний вид и адаптивность. -->
+<html lang="ru">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SkillTrade [IT] — Главная</title><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- header - общая шапка; nav - навигация; a - ссылка между статическими страницами. -->
+  <header class="topbar"><a class="brand" href="index.html">SkillTrade <b>[IT]</b></a><nav><a class="active" href="index.html">Главная</a><a href="catalog.html">Каталог навыков</a><a href="community.html">Сообщество</a><a href="messages.html">Сообщения</a><a href="profile.html">Профиль</a></nav><div class="auth-links"><a class="button small" href="login.html">Войти</a><a class="button small outline" href="register.html">Регистрация</a></div></header>
+  <main>
+    <p class="crumb">Главная страница</p>
+    <!-- section.hero - первый экран; h1 - главный заголовок; img - внешняя фотография, alt описывает ее для доступности. -->
+    <section class="hero panel"><div><h1>Обменивайся знаниями<br>в мире IT</h1><p>Учись, делись опытом и находи единомышленников.<br>Развивай навыки и помогай расти другим.</p><a class="button" href="catalog.html">Начать</a><a class="button outline" href="#about">Узнать больше</a></div><div class="hero-art"><img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1400&q=85" alt="Разработчик работает за ноутбуком"></div></section>
+    <!-- feature-grid - CSS Grid из карточек article; article хранит самостоятельный смысловой блок. -->
+    <section class="panel section"><h2>Возможности платформы</h2><div class="feature-grid"><article><img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=240&q=80" alt="Команда обсуждает проект"><div><h3>Обмен опытом</h3><p>Делитесь опытом и получайте новые знания от экспертов.</p></div></article><article><img src="https://images.unsplash.com/photo-1516321310764-4f2d2f7a0ba6?auto=format&fit=crop&w=240&q=80" alt="Работа с кодом"><div><h3>Каталог навыков</h3><p>Находите нужные навыки и развивайтесь в удобном формате.</p></div></article><article><img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=240&q=80" alt="Обсуждение в команде"><div><h3>Сообщество</h3><p>Общайтесь, заводите вопросы и находите профессионалов.</p></div></article><article><img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=240&q=80" alt="Рабочая встреча"><div><h3>Профессиональный рост</h3><p>Принимайте знания на практике и стройте карьеру.</p></div></article></div></section>
+    <!-- id=about - якорь для ссылки «Узнать больше»; tag-list - быстрые ссылки на каталог. -->
+    <section class="home-bottom" id="about"><div class="panel section"><h2>Преимущества</h2><div class="advantages"><div><h3>Доступность</h3><p>Знания всегда рядом и понятны каждому.</p></div><div><h3>Надёжность</h3><p>Проверенные эксперты и качественные материалы.</p></div><div><h3>Эффективность</h3><p>Практические знания и обмен опытом.</p></div></div></div><div class="panel section"><h2>Популярные направления</h2><div class="tag-list accent"><a href="catalog.html">Разработка</a><a href="catalog.html">Данные</a><a href="catalog.html">DevOps</a><a href="catalog.html">Дизайн</a><a href="catalog.html">Тестирование</a><a href="catalog.html">Безопасность</a></div></div></section>
+  </main><footer>© SkillTrade [IT]. Все права защищены.<span><a href="#about">О платформе</a><a href="#">Правила</a><a href="#">Конфиденциальность</a><a href="#">Контакты</a></span></footer>
+</body></html>
